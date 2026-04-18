@@ -27,7 +27,7 @@ This project simulates a realistic **software supply chain attack** by demonstra
 
 ```
 ┌───────────────┐     ┌────────────────┐     ┌──────────────┐     ┌──────────────┐
-│  Attacker     │────▶│  Malicious pkg │────▶│  CI/CD build │────▶│  Production  │
+│  Attacker     │───▶│  Malicious pkg │────▶│  CI/CD build │───▶│  Production  │
 │  publishes    │     │  installed as  │     │  runs w/o    │     │  backdoor    │
 │  package      │     │  dependency    │     │  validation  │     │  active      │
 └───────────────┘     └────────────────┘     └──────────────┘     └──────────────┘
